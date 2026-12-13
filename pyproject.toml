@@ -1,0 +1,12 @@
+[project]
+name = "bear-mini-study"
+version = "0.1.0"
+description = "Small re-runnable study of inherited supply-chain risk (deps.dev, OpenSSF Scorecard, OSV)"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,11 @@
+# system  package  [version]   (no version = deps.dev default version, recorded in the dataset)
+pypi fastapi
+pypi flask
+pypi django
+pypi requests
+pypi httpx
+pypi pydantic
+pypi uvicorn
+pypi pymongo
+pypi pandas
+pypi scrapy
